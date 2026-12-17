@@ -4,7 +4,7 @@ Product leader for applied AI in regulated businesses. My thread: decisions you 
 
 **Recent work**
 
-- **Applied AI Product Manager, Deloitte Product Engineering, Dec 2026 to present.**
+- **Applied AI Product Manager, Deloitte, Dec 2026 to present.**
 - **Senior Manager, Product at MPOWER Financing, Dec 2019 to Sep 2026.** Joined as employee #20 in India and grew to product head for International Student Lending and US Domestic Lending. Built the decisioning platform behind 27,000+ monthly applications, ran risk-based pricing with data science, and shipped Mira, an AI borrower-support assistant (98% containment across 35,277 users through September 2025).
 - 14 years across lending, payments and insurance.
 
